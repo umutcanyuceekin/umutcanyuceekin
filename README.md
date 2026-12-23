@@ -1,69 +1,32 @@
-# Merhaba! 👋 Ben Umutcan Yüceekin
-# Hello! 👋 I'm Umutcan Yüceekin
+# Umutcan Yüceekin
 
-Bilgisayar Mühendisliği mezunu ve yazılım geliştirmeye tutkulu bir mühendisiyim. Frontend ve veri toplama sistemleri üzerinde çalışıyor, IoT verileri ile makine öğrenmesi modelleri geliştirmeyi araştırıyorum. Projelerde takım çalışmasına ve etkili iletişime önem veriyorum.  
-I am a Computer Engineering graduate and a passionate software developer. I work on frontend and data collection systems and explore machine learning models using IoT data. I value teamwork and effective communication in projects.
+**Computer Engineer · Full-Stack & Mobile Developer**
 
----
-my personal porfolio : https://github.com/umutcanyuceekin/portfolio
-## 💻 Teknik Beceriler / Technical Skills
+I build web and cross-platform applications, with an interest in clean architecture, intuitive interfaces, and practical software that solves real problems. My background includes frontend engineering, backend development, mobile applications, and Python-based data processing.
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)  
-HTML ile web sayfaları ve kullanıcı arayüzleri tasarlayabiliyorum.  
-Able to design web pages and user interfaces using HTML.
+Bilgisayar mühendisiyim. Kullanıcı odaklı web ve mobil uygulamalar geliştiriyor, ürünleri fikir aşamasından çalışan yazılıma dönüştürmeye odaklanıyorum.
 
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)  
-CSS ile modern ve responsive tasarımlar oluşturabiliyorum.  
-Able to create modern and responsive designs with CSS.
+## Selected work
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)  
-JavaScript ile interaktif web uygulamaları geliştirebiliyorum.  
-Develop interactive web applications using JavaScript.
+| Project | What it demonstrates | Explore |
+| :--- | :--- | :--- |
+| **Namaz Vakti+** | Flutter mobile application with prayer-time calculations, notifications, local storage and monetization | [Showcase](https://github.com/umutcanyuceekin/namaz-vakti-plus-showcase) · [Google Play](https://play.google.com/store/apps/details?id=com.umutcanyuceekin.namazvaktiplus) |
+| **Namaz Vakti+ Landing Page** | Responsive product website built with HTML, CSS and JavaScript | [Repository](https://github.com/umutcanyuceekin/namazvaktiplus-website-) |
+| **Garbage Classification — Dataset Preparation** | Python utility for class-based training, validation and test dataset splitting | [Repository](https://github.com/umutcanyuceekin/garbage-classification) |
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)  
-React ile dinamik ve kullanıcı odaklı frontend uygulamaları geliştirebiliyorum.  
-Build dynamic and user-focused frontend applications with React.
+## Technology
 
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)  
-Node.js ile temel backend geliştirme ve veri yönetimi yapabiliyorum.  
-Perform basic backend development and data management with Node.js.
+**Mobile:** Flutter, Dart, React Native  
+**Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML/CSS  
+**Backend & data:** Node.js, Python, REST APIs, SQL, Prisma  
+**Tools:** Git, GitHub, Xcode, Docker
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)  
-Python ile veri analizi ve makine öğrenmesi projeleri geliştirdim.
-Develop data analysis and machine learning projects with Python.
+## Background
 
-![Machine Learning](https://img.shields.io/badge/-ML-FF6F61?style=flat&logo=google&logoColor=white)  
-Toplanan veriler üzerinden makine öğrenmesi modelleri oluşturup analiz yapabiliyorum.  
-Create and analyze machine learning models using collected data.
+- B.Sc. in Computer Engineering, Kahramanmaraş Sütçü İmam University (2025)
+- Frontend engineering internship at Hesap.co (2023)
+- University community leadership and team coordination at 1907ÜNİFEB
 
----
+## Connect
 
-## 🚀 Öne Çıkan Projeler / Notable Projects
-
-- **Hesap.co Frontend** – Staj sırasında geliştirdiğim kullanıcı arayüzleri ve etkileşimler  
-  Developed user interfaces and interactions during internship.
-
-- **Portfolio** – Portfolio sayfam
-- **Atık Yönetimi Makine Öğrenmesi Projesi** – Toplanan verilerle atık yönetimi ve optimizasyon modeli  
-  Waste Management Machine Learning Project – Optimization model using collected data.
-
----
-
-## 🎓 Üniversite Kulüp Projeleri / University Club Projects
-
-- 1907 ÜNİFEB topluluk projeleri – Üniversite topluluk başkanlığı görevim sırasında takım koordinasyonu ve iletişim becerilerini kullanarak çeşitli etkinlik ve yazılım projelerini yönettim  
-  Managed university club projects as president, using teamwork and communication skills for events and software projects.
-
----
-
-## 🌱 İlgi Alanları / Interests
-
-- Tarih ve antik çağ araştırmaları / History and ancient civilizations  
-- Açık kaynak projelere katkı sağlamak / Contributing to open source projects  
-
-
----
-
-## 📫 İletişim / Contact
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umutcan-yüceekin-0182b6209/)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/umutcanyuceekin)
+[LinkedIn](https://www.linkedin.com/in/umutcan-yüceekin-0182b6209/) · [GitHub](https://github.com/umutcanyuceekin)
